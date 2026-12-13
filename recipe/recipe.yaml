@@ -37,7 +37,7 @@ requirements:
     - sed
     - perl
     - ghostscript
-    - pkg-config
+    - pkgconf
     - bison
     - gperf
     - if: linux
@@ -54,7 +54,7 @@ requirements:
     - liblapacke
     - pcre
     - ghostscript
-    - pkg-config
+    - pkgconf
     - sundials
     - readline
     - arpack
