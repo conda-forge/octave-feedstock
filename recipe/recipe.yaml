@@ -148,6 +148,9 @@ tests:
       octave --eval "imwrite(uint8(rand(20,20,3).*255),'test.jpg')"
       octave --eval "help pkg"
       octave --eval "path"
+      for dir in $(mkoctfile -p FLIBS | tr ' ' '\n' | grep '^-L' | sed 's/^-L//'); do
+        test -d "$dir" || { echo "mkoctfile FLIBS references missing directory: $dir"; exit 1; }
+      done
 
 about:
   homepage: https://www.gnu.org/software/octave/
