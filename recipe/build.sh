@@ -32,6 +32,9 @@ fi
     --with-hdf5-includedir=${PREFIX}/include \
     --with-hdf5-libdir=${PREFIX}/lib || { cat config.log; exit 1; }
 
+# Keep build-env-only flags out of the FLIBS that mkoctfile gives to packages, see #171
+sed -i.bak -e "s|-L${BUILD_PREFIX}/[^ '\"]*||g" -e "s|-lemutls_w||g" -e "s|-lheapt_w||g" build-aux/subst-config-vals.sh && rm build-aux/subst-config-vals.sh.bak
+
 make -j${CPU_COUNT}
 make install
 
