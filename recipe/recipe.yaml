@@ -52,6 +52,9 @@ requirements:
     - libcblas
     - liblapack
     - liblapacke
+    - if: osx
+      then:
+        - fast_float
     - pcre
     - ghostscript
     - pkgconf
