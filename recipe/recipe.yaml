@@ -1,5 +1,5 @@
 context:
-  version: "11.2.0"
+  version: "11.3.0"
   major: 11
 
 package:
@@ -10,7 +10,7 @@ source:
   url:
     - https://ftp.gnu.org/gnu/octave/octave-${{ version }}.tar.gz
     - https://ftpmirror.gnu.org/octave/octave-${{ version }}.tar.gz
-  sha256: cd5d2731b61c861ff20ca30dddeceb366444b918c7a2e959986f03aec36e4fa2
+  sha256: cb589feb3cef84d134854683718c9c13e0b471ea916d0761be7a8c4e261a32d1
 
 build:
   number: 0
